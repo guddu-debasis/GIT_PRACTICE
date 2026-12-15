@@ -17,6 +17,14 @@ const divide = (a, b) => {
     return a / b;
 };
 
+const logarithm = (a, b) => {
+    if (a <= 0 || b <= 0 || b === 1) {
+        return "Invalid input for logarithm";
+    }
+    return Math.log(a) / Math.log(b);
+}
+
+
 const modulo = (a, b) => {
     if (b === 0) {
         return "Cannot perform modulo by zero";
