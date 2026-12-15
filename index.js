@@ -24,8 +24,13 @@ const modulo = (a, b) => {
     return a % b;
 }
 
+const exponentiate = (a, b) => {
+    return Math.pow(a, b);
+}
+
 add(5, 3);
 add(10, 15);
 subtract(20, 5);
 multiply(4, 6);
 divide(10, 2);
+exponentiate(2, 3);
