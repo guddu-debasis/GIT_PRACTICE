@@ -17,6 +17,13 @@ const divide = (a, b) => {
     return a / b;
 };
 
+const modulo = (a, b) => {
+    if (b === 0) {
+        return "Cannot perform modulo by zero";
+    }
+    return a % b;
+}
+
 add(5, 3);
 add(10, 15);
 subtract(20, 5);
